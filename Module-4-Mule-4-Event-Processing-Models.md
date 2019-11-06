@@ -13,6 +13,8 @@ Questions
 
     5) How mule runtime defines processing strategy for a flow ?
 
+    6) Identify Processing Strategy of mule scopes and components ?  
+
 Links
 
  https://docs.mulesoft.com/mule-runtime/3.9/flow-processing-strategies
@@ -23,3 +25,4 @@ Links
 
 
   
+
