@@ -1,1 +1,1 @@
-### # Mulesoft architecture notes
+###  Mulesoft architecture notes
