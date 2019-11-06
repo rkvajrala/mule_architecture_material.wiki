@@ -2,14 +2,23 @@
 ***
 ## 1) Mule Processing Strategies
 Questions
+
     1) Difference btw Synchronous,Asyc,Non Blocking Processing Strategies ?
+
     2) How to configure various processing strategies ?
+
     3) What is reliability pattern?
+
     4) Fine tune processing strategies?
+
     5) How mule runtime defines processing strategy for a flow ?
+
 Links
+
  https://docs.mulesoft.com/mule-runtime/3.9/flow-processing-strategies
+
  https://www.ricston.com/blog/synchronous-non-blocking-processing-strategies/
+
  https://docs.mulesoft.com/mule-runtime/3.9/reliability-patterns
 
 
