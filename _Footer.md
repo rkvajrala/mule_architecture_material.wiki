@@ -1,1 +1,1 @@
-Notes for Mulesoft Architecture exam
+Mulesoft Architecture exam notes
