@@ -1,1 +1,0 @@
-###  Mulesoft architecture notes
