@@ -1,4 +1,4 @@
-
+## VM Connector
 Questions:
 
 1) What is VM Connector ?
@@ -15,4 +15,6 @@ https://docs.mulesoft.com/connectors/vm/vm-connector
 https://blogs.mulesoft.com/dev/tech-ramblings/what-is-the-difference-between-using-private-flow-versus-vm-transport/
 https://docs.mulesoft.com/connectors/vm/vm-reference
 https://blogs.mulesoft.com/dev/anypoint-platform-dev/mule-school-the-mulemessage-property-scopes-and-variables/
+
+## JMS Connector
 
