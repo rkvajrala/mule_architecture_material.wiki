@@ -6,8 +6,10 @@ Questions:
 3) Limitations of VM Connector ?
 4) How to create VM connector ?
 5) What are different operations in VM Connect ?
+6) When to use VM Connectors over flow references ?
 
 Links:
 
 https://docs.mulesoft.com/connectors/vm/vm-connector
+https://blogs.mulesoft.com/dev/tech-ramblings/what-is-the-difference-between-using-private-flow-versus-vm-transport/
 https://docs.mulesoft.com/connectors/vm/vm-reference
