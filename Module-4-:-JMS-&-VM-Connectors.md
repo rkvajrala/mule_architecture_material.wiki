@@ -7,9 +7,12 @@ Questions:
 4) How to create VM connector ?
 5) What are different operations in VM Connect ?
 6) When to use VM Connectors over flow references ?
+7) What is Transport Barrier ?
 
 Links:
 
 https://docs.mulesoft.com/connectors/vm/vm-connector
 https://blogs.mulesoft.com/dev/tech-ramblings/what-is-the-difference-between-using-private-flow-versus-vm-transport/
 https://docs.mulesoft.com/connectors/vm/vm-reference
+https://blogs.mulesoft.com/dev/anypoint-platform-dev/mule-school-the-mulemessage-property-scopes-and-variables/
+
