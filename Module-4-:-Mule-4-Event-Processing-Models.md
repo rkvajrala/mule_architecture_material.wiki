@@ -17,6 +17,12 @@ Questions
 
     7) How transactions effect processing strategy ?
 
+    8) Diffrence btw Async and Subflow ?
+
+    9) What is Single Resource Transaction ?
+
+    10) What is Extended transactions (XA) ?
+
 Links
 
  https://docs.mulesoft.com/mule-runtime/3.9/flow-processing-strategies
@@ -27,6 +33,11 @@ Links
 
  https://docs.mulesoft.com/mule-runtime/4.2/transaction-management#tx_scopes_routers
 
+ https://docs.mulesoft.com/mule-runtime/4.2/async-scope-reference
+
+ https://docs.mulesoft.com/mule-runtime/4.2/single-resource-transaction
+
+ https://docs.mulesoft.com/mule-runtime/4.2/xa-transactions
 
   
 
