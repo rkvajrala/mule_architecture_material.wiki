@@ -10,3 +10,4 @@ Questions:
 Links:
 
 https://docs.mulesoft.com/connectors/vm/vm-connector
+https://docs.mulesoft.com/connectors/vm/vm-reference
