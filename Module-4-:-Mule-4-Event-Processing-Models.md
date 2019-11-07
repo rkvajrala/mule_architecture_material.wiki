@@ -15,6 +15,8 @@ Questions
 
     6) Identify Processing Strategy of mule scopes and components ?  
 
+    7) How transactions effect processing strategy ?
+
 Links
 
  https://docs.mulesoft.com/mule-runtime/3.9/flow-processing-strategies
@@ -22,6 +24,8 @@ Links
  https://www.ricston.com/blog/synchronous-non-blocking-processing-strategies/
 
  https://docs.mulesoft.com/mule-runtime/3.9/reliability-patterns
+
+ https://docs.mulesoft.com/mule-runtime/4.2/transaction-management#tx_scopes_routers
 
 
   
