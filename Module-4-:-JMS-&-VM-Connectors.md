@@ -19,8 +19,12 @@ https://blogs.mulesoft.com/dev/anypoint-platform-dev/mule-school-the-mulemessage
 ## JMS Connector
 
 1. JMS vs VM
+1. How to achive reliability pattern through VM/JMS connector ?
 
 Links
 
  http://www.archive.ricston.com/blog/vm-jms/
-
+ 
+ https://blogs.perficient.com/2018/05/05/ensuring-reliable-message-delivery-in-mulesoft-applications/
+ 
+ 
