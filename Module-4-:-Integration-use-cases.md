@@ -1,5 +1,7 @@
-1) common order platform 
-2) CRM Integration
+# Real-time Integrations
+# Near Real-time Integrations
+# Batch Integrations
+ CRM Integration
 3) Urban science
 4) Venture processing
 5) TFS Status update
