@@ -1,7 +1,9 @@
 # Real-time Integrations
-# Near Real-time Integrations
+CRM Integration
+ CRM SF INTEGRATION
+
 # Batch Integrations
- CRM Integration
+ 
 
 3) Urban science
 
@@ -15,7 +17,7 @@
 
 8) pure cloud
 
-9) CRM SF INTEGRATION
+9)
 
 10) LIVE TEXT INTEGRATION
 
