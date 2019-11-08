@@ -1,6 +1,6 @@
 
 ***
-## 1) Mule Processing Strategies
+## Mule Processing Strategies
 Questions
 
     1) Difference btw Synchronous,Asyc,Non Blocking Processing Strategies ?
