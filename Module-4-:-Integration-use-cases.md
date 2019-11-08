@@ -1,27 +1,28 @@
 # Real-time Integrations
-CRM Integration
+
+ CRM Integration
+
  CRM SF INTEGRATION
+
+ Urban science Leads Integration
+
+ TFS Status update
+
+ ADESA CR
+ 
+ LIVE TEXT INTEGRATION
+
 
 # Batch Integrations
  
+  Venture processing
+  
+  Openlane
+  
+  Pure Cloud
 
-3) Urban science
+  PO SPS INTEGRATION
 
-4) Venture processing
+  837 INTEGRATION
 
-5) TFS Status update
-
-6) ADESA CR
-
-7) Openlane
-
-8) pure cloud
-
-9)
-
-10) LIVE TEXT INTEGRATION
-
-11) PO SPS INTEGRATION
-
-12) 837 INTEGRATION
-13) Inspection Requestload
+  Inspection Requestload
