@@ -6,9 +6,9 @@
 
  Urban science Leads Integration
 
- TFS Status update
+ TFS Status/CR update
 
- ADESA CR
+ ADESA Status/CR update
  
  LIVE TEXT INTEGRATION
 
