@@ -21,5 +21,6 @@ https://blogs.mulesoft.com/dev/anypoint-platform-dev/mule-school-the-mulemessage
 1. JMS vs VM
 
 Links
-1. http://www.archive.ricston.com/blog/vm-jms/
+
+ http://www.archive.ricston.com/blog/vm-jms/
 
