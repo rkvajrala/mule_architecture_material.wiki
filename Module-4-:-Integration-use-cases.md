@@ -1,16 +1,16 @@
 # Real-time Integrations
 
- CRM Integration
+ * CRM Integration
 
- CRM SF INTEGRATION
+*  CRM SF INTEGRATION
 
- Urban science Leads Integration
+*  Urban science Leads Integration
 
- TFS Status/CR update
+*  TFS Status/CR update
 
- ADESA Status/CR update
+*  ADESA Status/CR update
  
- LIVE TEXT INTEGRATION
+*  LIVE TEXT INTEGRATION
 
 
 # Batch Integrations
