@@ -15,14 +15,14 @@
 
 # Batch Integrations
  
-  Venture processing
-  
-  Openlane
-  
-  Pure Cloud
+ 1.  Venture processing
+1.   
+1.   Openlane
+1.   
+1.   Pure Cloud
 
-  PO SPS INTEGRATION
+1.   PO SPS INTEGRATION
 
-  837 INTEGRATION
+1.   837 INTEGRATION
 
-  Inspection Requestload
+1.   Inspection Requestload
