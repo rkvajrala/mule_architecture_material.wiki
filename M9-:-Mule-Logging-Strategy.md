@@ -6,8 +6,16 @@ Questions
 
 2) How to use API to get Audit log information ?
 
+3) Does cloudhub maintains some sort of audit logs?
 
- 
+4) Do we need to implment audit logs via jms audit?
+
+5) Do we need to implement log4j, and edit its configuration to do audit logging?
+
+6) Do we need to enable "Track Business Event"? to help audit logging?
+
+7) Do we need to use "Custom Business Event" to help audit logging?
+
 
 Links
 
