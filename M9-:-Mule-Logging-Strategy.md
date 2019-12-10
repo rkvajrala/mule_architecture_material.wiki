@@ -19,6 +19,8 @@ Questions
 
 Links
 
+https://docs.mulesoft.com/mule-runtime/4.2/logging-and-debugging
+
 https://help.mulesoft.com/s/article/How-to-generate-your-Authorization-Bearer-token-for-Anypoint-Platform?ui-force-components-controllers-recordGlobalValueProvider.RecordGvp.getRecord=1&r=9
 
 https://help.mulesoft.com/s/article/How-to-get-Anypoint-Platform-Audit-Logs-using-API
