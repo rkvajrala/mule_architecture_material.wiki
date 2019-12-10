@@ -10,7 +10,7 @@ Questions
 
 3) Does cloudhub maintains some sort of audit logs?
 
-4) Do we need to implment audit logs via jms audit?
+4) Do we need to implement audit logs via jms audit?
 
 5) Do we need to implement log4j, and edit its configuration to do audit logging?
 
