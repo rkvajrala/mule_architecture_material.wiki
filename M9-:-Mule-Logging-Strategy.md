@@ -6,6 +6,8 @@ Questions
 
 2) How to use API to get Audit log information ?
 
+3) How to send Mule Runtime logs to splunk ?
+
 3) Does cloudhub maintains some sort of audit logs?
 
 4) Do we need to implment audit logs via jms audit?
@@ -22,6 +24,8 @@ Links
 https://docs.mulesoft.com/mule-runtime/4.2/logging-and-debugging
 
 https://docs.mulesoft.com/runtime-manager/logs
+
+https://help.mulesoft.com/s/article/How-to-send-CloudHub-Logs-to-Splunk
 
 https://help.mulesoft.com/s/article/How-to-generate-your-Authorization-Bearer-token-for-Anypoint-Platform?ui-force-components-controllers-recordGlobalValueProvider.RecordGvp.getRecord=1&r=9
 
