@@ -1,4 +1,10 @@
 ## Welcome to the mule_architecture_material wiki!
+0) What you have done in Mulesoft ? 
+    - Talk about API,RAML,API Gateway,Policies
+    - Talk about System, Process and Experience API
+    - Flow
+    - Cloud Hub Deployment 
+    - Dataweave 2.0
 
 1) API VS SOA ?
 
@@ -11,3 +17,27 @@
 5) Main components of AnypointPlatform ?
 
 6) Mule Event vs Mule Message ?
+
+7) Calling Java class in DW ?
+
+8) API Life Cycle ?
+
+9) What is object store and how do you use it ?
+
+10) How to use MUnit ?
+
+11) How to use CICD in developing Mule applications ?
+
+12) Containerization of Mule Applications
+
+13) Explain Mule exception strategy ?
+
+14) Explain Mule deployment strategy ?
+
+15) Difference between Mule3 and Mule4 ?
+
+16) How to call Java Code not in the application and its deployment strategy ?
+
+17) How to secure your configurations ?
+
+18) Talk about separating configuration from the applications
