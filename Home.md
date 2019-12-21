@@ -24,6 +24,8 @@
 
 9) What is object store and how do you use it ?
 
+10) How can you secure API in MuleSoft ?
+
 10) How to use MUnit ?
 
 11) How to use CICD in developing Mule applications ?
