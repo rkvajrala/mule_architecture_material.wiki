@@ -27,7 +27,9 @@
 10) How to use MUnit ?
 
 11) How to use CICD in developing Mule applications ?
-
+    - Maven 
+    - Jenkins
+    - Github
 12) Containerization of Mule Applications
 
 13) Explain Mule exception strategy ?
