@@ -45,3 +45,5 @@
 17) How to secure your configurations ?
 
 18) Talk about separating configuration from the applications
+
+19) Difference between URI parameter and Query parameter ?
