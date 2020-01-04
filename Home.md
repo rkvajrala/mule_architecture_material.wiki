@@ -51,3 +51,8 @@
 20) common functions used in Dataweave 2.0
 
 21) difference between map and map objects ?
+
+22) How do you import xml schemas ?
+
+23) 
+
