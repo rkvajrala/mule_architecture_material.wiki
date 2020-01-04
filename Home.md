@@ -47,3 +47,7 @@
 18) Talk about separating configuration from the applications
 
 19) Difference between URI parameter and Query parameter ?
+
+20) common functions used in Dataweave 2.0
+
+21) difference between map and map objects ?
