@@ -10,7 +10,7 @@
 
 2) API VS WebService ?
 
-3) Applicationcation-Led connectivity ?
+3) Application-Led connectivity ?
 
 4) AnyPoint-Platform ?
 
@@ -48,11 +48,11 @@
 
 19) Difference between URI parameter and Query parameter ?
 
-20) common functions used in Dataweave 2.0
+20) Common functions used in Dataweave 2.0
 
-21) difference between map and map objects ?
+21) Difference between map and map objects ?
 
-22) How do you import xml schemas ?
+22) How do you import XML schema ?
 
-23) 
+23) Rest API best practices ?
 
