@@ -39,7 +39,9 @@
 14) Explain Mule deployment strategy ?
 
 15) Difference between Mule3 and Mule4 ?
-
+    - Exception
+    - Dataweave
+    - Message level 
 16) How to call Java Code not in the application and its deployment strategy ?
 
 17) How to secure your configurations ?
