@@ -2,8 +2,8 @@
 1) What you have done in Mulesoft ? 
     - Talk about API,RAML,API Gateway,Policies
     - Talk about System, Process and Experience API
-    - Flow
-    - Cloud Hub Deployment 
+    - Flows
+    - Cloud Hub Deployment
     - Dataweave 2.0
 
 1) API VS SOA ?
@@ -23,8 +23,15 @@
 8) API Life Cycle ?
 
 9) What is object store and how do you use it ?
-
+    - Store 
+    - Retrieve
 10) How can you secure API in MuleSoft ?
+    - Basic Authentication
+    - OAuth 
+    - Enforcing ClientId and SecretID
+    - Rate Limiting & SLA based
+    - IP White listing
+    - IP Black listing
 
 10) How to use MUnit ?
 
