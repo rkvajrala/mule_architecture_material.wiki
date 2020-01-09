@@ -94,7 +94,7 @@
 24) Have you added custom policy for API manager ?
 
 25) what is API Auto Discovery ?
-     - Add Auto Configuration in the mule application
+     - Add Auto Discovery Configuration in the mule application
 
 26) Tell me about  SEDA (Staged Event Driven Architecture) Queue 
 
