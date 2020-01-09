@@ -73,13 +73,14 @@
 19) Difference between URI parameter and Query parameter ?
 
 20) Common functions used in Dataweave 2.0
-    - Map 
-    - MapObject 
-    - flatten
-    - filter
+    - Map - Iterates over items in an array and outputs the results into a new array.
+    - MapObject - Iterates over an object using a mapper that acts on keys, values, or indices of that object.
+    - Flatten - Turns a nested array (such as [ [1], [2] ]) into a simple array (such as [1, 2]).
+    - Reduce - Applies a reduction expression to the elements in an array
+    - Pluck - Iterate over each element within <prices/> and returns arrays of their keys, values, and indices.
+    - Order By
+    - Filter 
     - Format 
-    - Reduce
-    -
 
 21) Difference between map and map objects ?
 
