@@ -19,6 +19,9 @@
 6) Mule Event vs Mule Message ?
 
 7) Calling Java class in DW ?
+   - you import the class and call the methods
+       - Static class -> MyUtils::appendRandom("myString")
+       - Non Static class -> a: MyClass::new("myString").foo
 
 8) API Life Cycle ?
     - Design - Simulate - feedback - Validate
