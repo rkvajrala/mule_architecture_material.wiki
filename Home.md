@@ -21,6 +21,9 @@
 7) Calling Java class in DW ?
 
 8) API Life Cycle ?
+    - Design - Simulate - feedback - Validate
+    - Build - Test
+    - Version - Secure - Deploy - manage - Troubleshoot - Scale
 
 9) What is object store and how do you use it ?
     - Store 
@@ -37,18 +40,30 @@
 
 11) How to use CICD in developing Mule applications ?
     - Maven 
-    - Jenkins
     - Github
+    - Jenkins
+
 12) Containerization of Mule Applications
 
 13) Explain Mule exception strategy ?
-
+    - On Error Propagate
+    - On Error Continue
+    - Mule Error Handler
 14) Explain Mule deployment strategy ?
 
 15) Difference between Mule3 and Mule4 ?
     - Exception
+       - Simplified exception handling
+       - New try scope
     - Dataweave
+      - Built in streaming capabilities
+      - Data can be read multiple times
+      - Calling Static Java functions from Dataweave
+      - No need to convert payload to java objects before accessing data
+      - Simplified logging 
     - Message level 
+       - No inbound and outbound properties, No attachments, Flow and session variables
+   
 16) How to call Java Code not in the application and its deployment strategy ?
 
 17) How to secure your configurations ?
@@ -58,6 +73,13 @@
 19) Difference between URI parameter and Query parameter ?
 
 20) Common functions used in Dataweave 2.0
+    - Map 
+    - MapObject 
+    - flatten
+    - filter
+    - Format 
+    - Reduce
+    -
 
 21) Difference between map and map objects ?
 
@@ -72,5 +94,7 @@
 
 25) what is API Auto Discovery ?
      - Add Auto Configuration in the mule application
+
+26) Tell me about  SEDA (Staged Event Driven Architecture) Queue 
 
 
