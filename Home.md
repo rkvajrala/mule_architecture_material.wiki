@@ -64,6 +64,13 @@
 22) How do you import XML schema ?
 
 23) Rest API best practices ?
-
+     - Datatypes
+     - Resource Types
+     - Traits
+     - Examples
 24) Have you added custom policy for API manager ?
+
+25) what is API Auto Discovery ?
+     - Add Auto Configuration in the mule application
+
 
