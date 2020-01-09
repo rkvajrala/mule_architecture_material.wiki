@@ -58,3 +58,5 @@
 
 23) Rest API best practices ?
 
+24) Have you added custom policy for API manager ?
+
