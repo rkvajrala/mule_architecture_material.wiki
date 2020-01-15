@@ -38,6 +38,8 @@
     - Rate Limiting & SLA based
     - IP White listing
     - IP Black listing
+    - Message Logging
+    - Message Tokenzitaion
 
 10) How to use MUnit ?
 
@@ -100,5 +102,8 @@
      - Add Auto Discovery Configuration in the mule application
 
 26) Tell me about  SEDA (Staged Event Driven Architecture) Queue 
+
+27) Monitoring and alerts in Mule Application
+
 
 
