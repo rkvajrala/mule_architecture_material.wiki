@@ -47,6 +47,7 @@
     - Maven 
     - Github
     - Jenkins
+    - https://blogs.mulesoft.com/dev/anypoint-platform-dev/how-to-build-continuous-integration-deployment-api-lifecycle/
 
 12) Containerization of Mule Applications
 
