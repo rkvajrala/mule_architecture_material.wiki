@@ -106,6 +106,13 @@
 27) Monitoring and alerts in Mule Application
 
 28) Explain Logging in Cloud-Hub and Its limitations ?
+29) What kind of information do you log ?
+   - Correlation Id
+   - Flow Name 
+   - Application Name
+   - Environment 
+   - Log Message
+   - Data points
 
 
 
