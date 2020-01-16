@@ -37,4 +37,5 @@ https://help.mulesoft.com/s/article/How-to-generate-your-Authorization-Bearer-to
 https://help.mulesoft.com/s/article/How-to-get-Anypoint-Platform-Audit-Logs-using-API
 
 https://www.avioconsulting.com/blog/mule-cloudhub-logging-custom-logger-and-elk
+https://blogs.mulesoft.com/dev/anypoint-platform-dev/json-logging-mule-4/
 
