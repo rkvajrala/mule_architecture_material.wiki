@@ -116,6 +116,7 @@
    - Log Location info
 
 30) Mule development best practices ?
+    - https://jazzteam.org/en/technical-articles/best-practices-mule-esb/
 
 
 
