@@ -105,5 +105,7 @@
 
 27) Monitoring and alerts in Mule Application
 
+28) Explain Logging in Cloud-Hub and Its limitations ?
+
 
 
