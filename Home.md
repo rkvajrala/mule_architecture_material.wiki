@@ -79,7 +79,7 @@
 18) Talk about separating configuration from the applications
 
 19) Difference between URI parameter and Query parameter ?
-
+     - URI Parameter is used to define new resource request path
 20) Common functions used in Dataweave 2.0
     - Map - Iterates over items in an array and outputs the results into a new array.
     - MapObject - Iterates over an object using a mapper that acts on keys, values, or indices of that object.
