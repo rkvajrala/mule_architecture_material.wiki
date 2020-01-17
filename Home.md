@@ -10,8 +10,9 @@
 
 2) API VS WebService ?
 
-3) Application-Led connectivity ?
-
+3) API-Led connectivity ?
+   - Idea is to create Application network with applications, data and devices connected with APIs to make them pluggable  and reusable in the organization.
+   
 4) AnyPoint-Platform ?
 
 5) Main components of AnypointPlatform ?
