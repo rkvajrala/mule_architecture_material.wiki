@@ -15,11 +15,12 @@
   - With this approach in IT architecture rather than connecting assets in point to point, build layers of APIs that are responsible for use APIs and expose each asset as managed API.
  - These reusable APIs fall into three categories.
     - SystemAPI - Core systems of record
-    - ProcessAPI - Connecting to single or multiple systems api and aggregate 
+    - ProcessAPI - Connecting to single or multiple systems api and aggregate data
+    - Experience API -
    
 4) AnyPoint-Platform ?
 
-5) Main components of AnypointPlatform ?
+5) Main components of AnypointPlatform ? 
 
 6) Mule Event vs Mule Message ?
 
