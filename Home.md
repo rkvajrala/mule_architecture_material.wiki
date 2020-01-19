@@ -11,7 +11,11 @@
 2) API VS WebService ?
 
 3) API-Led connectivity ?
-   - Idea is to create Application network with applications, data and devices connected with APIs to make them pluggable  and reusable in the organization.
+   - Idea of API-Led connectivity approach is to create a seamless network of applications, data and devices connected with reusable APIs.
+  - With this approach in IT architecture rather than connecting assets in point to point, build layers of APIs that are responsible for use APIs and expose each asset as managed API.
+ - These reusable APIs fall into three categories.
+    - SystemAPI - Core systems of record
+    - ProcessAPI - Connecting to single or multiple systems api and aggregate 
    
 4) AnyPoint-Platform ?
 
