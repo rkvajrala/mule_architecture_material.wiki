@@ -37,18 +37,32 @@
     - Build - Test
     - Version - Secure - Deploy - manage - Troubleshoot - Scale
   
-6) AnyPoint-Platform ?
+6) AnyPoint-Platform - MuleSoft hosted cloud implementation
 
 7) Main components of AnypointPlatform ? 
-
+     - Design Center
+       - API Designer
+       - Flow Designer
+     - Exchange 
+         - Discover
+         - Share Reuseable API
+         - Documentation 
+     - Management Center
+        - Access Management
+        - Runtime Manager
+        - API Manager
+           - API Gateway
+           - Policies
+        - Visualizer
+        - Monitoring & Alerts
+ 
+      
 8) Mule Event vs Mule Message ?
 
 9) Calling Java class in DW ?
    - you import the class and call the methods
        - Static class -> MyUtils::appendRandom("myString")
        - Non Static class -> a: MyClass::new("myString").foo
-
-
 
 10) What is object store and how do you use it ?
     - Store 
