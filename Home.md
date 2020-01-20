@@ -1,7 +1,7 @@
 ## All Interview questions for Mule Developer
 1) What you have done in Mulesoft ? 
-    - Talk about API,RAML,API Gateway,Policies
-    - Talk about System, Process and Experience API
+    - Talk about API, RAML, API Gateway and Policies
+    - Talk about System, Process and Experience APIs
     - Flows
     - Cloud Hub Deployment
     - Dataweave 2.0
