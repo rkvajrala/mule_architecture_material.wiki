@@ -19,6 +19,14 @@
       - SystemAPI - Core systems of record
       - ProcessAPI - Connecting to single or multiple systems api and aggregate data
       - Experience API -
+
+4) How to define API specification ?
+    - RAML 
+       - you can define RAML using YAML 1.2 or JSON
+       - Tools
+            - API Designer
+            - API Work Bench
+            
    
 4) AnyPoint-Platform ?
 
