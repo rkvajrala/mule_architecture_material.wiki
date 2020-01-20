@@ -32,11 +32,10 @@
             - API Work Bench
       - https://www.baeldung.com/raml-restful-api-modeling-language-tutorial 
 5) Rest API best practices ?
-     - Datatypes
+     - Types
      - Resource Types
      - Traits
      - Examples
-
   
 6) AnyPoint-Platform - MuleSoft hosted cloud implementation
 
