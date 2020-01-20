@@ -26,8 +26,12 @@
        - Tools
             - API Designer
             - API Work Bench
-      - https://www.baeldung.com/raml-restful-api-modeling-language-tutorial
-
+      - https://www.baeldung.com/raml-restful-api-modeling-language-tutorial 
+5) Rest API best practices ?
+     - Datatypes
+     - Resource Types
+     - Traits
+     - Examples
 5) API Life Cycle ?
     - Design - Simulate - feedback - Validate
     - Build - Test
@@ -112,11 +116,7 @@
 
 25) How do you import XML schema ?
 
-26) Rest API best practices ?
-     - Datatypes
-     - Resource Types
-     - Traits
-     - Examples
+
 27) Have you added custom policy for API manager ?
 
 28) what is API Auto Discovery ?
