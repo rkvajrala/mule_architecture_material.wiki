@@ -19,6 +19,10 @@
       - SystemAPI - Core systems of record
       - ProcessAPI - Connecting to single or multiple systems api and aggregate data
       - Experience API -
+5) API Life Cycle ?
+    - Design - Simulate - feedback - Validate
+    - Build - Test
+    - Version - Secure - Deploy - manage - Troubleshoot - Scale
 
 4) How to define API specification ?
     - RAML 
@@ -32,10 +36,7 @@
      - Resource Types
      - Traits
      - Examples
-5) API Life Cycle ?
-    - Design - Simulate - feedback - Validate
-    - Build - Test
-    - Version - Secure - Deploy - manage - Troubleshoot - Scale
+
   
 6) AnyPoint-Platform - MuleSoft hosted cloud implementation
 
