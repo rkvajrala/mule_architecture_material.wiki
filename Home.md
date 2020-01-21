@@ -65,8 +65,12 @@
        - Non Static class -> a: MyClass::new("myString").foo
 
 10) What is object store and how do you use it ?
-    - Store 
-    - Retrieve
+   - Is an object store which allows you to store key value pairs 
+      - Synchronization information like watermarks
+      - Temporary access tokens
+      - State across cluster nodes
+       - Store 
+       - Retrieve
 11) How can you secure API in MuleSoft ?
     - Basic Authentication
     - OAuth 
