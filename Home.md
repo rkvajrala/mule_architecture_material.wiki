@@ -80,7 +80,7 @@
       - State across cluster nodes
        - Store 
        - Retrieve
-https://blogs.mulesoft.com/dev/anypoint-platform-dev/new-mule-4-objectstore-connector/
+    - https://blogs.mulesoft.com/dev/anypoint-platform-dev/new-mule-4-objectstore-connector/
 
 12) How to use MUnit ?
 
