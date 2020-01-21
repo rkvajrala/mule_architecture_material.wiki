@@ -18,7 +18,9 @@
    - These reusable APIs fall into three categories.
       - SystemAPI - Core systems of record
       - ProcessAPI - Connecting to single or multiple systems api and aggregate data
-      - Experience API -
+      - Experience API 
+   - Exchange for storing, publishing API assets and sharing
+
 5) API Life Cycle ?
     - Design - Simulate - feedback - Validate
     - Build - Test
