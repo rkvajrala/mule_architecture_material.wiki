@@ -36,6 +36,15 @@
      - Resource Types
      - Traits
      - Examples
+11) How can you secure API in MuleSoft ?
+    - Basic Authentication
+    - OAuth 
+    - Enforcing ClientId and SecretID
+    - Rate Limiting & SLA based
+    - IP White listing
+    - IP Black listing
+    - Message Logging
+    - Message Tokenzitaion
   
 6) AnyPoint-Platform - MuleSoft hosted cloud implementation
 
@@ -71,15 +80,6 @@
       - State across cluster nodes
        - Store 
        - Retrieve
-11) How can you secure API in MuleSoft ?
-    - Basic Authentication
-    - OAuth 
-    - Enforcing ClientId and SecretID
-    - Rate Limiting & SLA based
-    - IP White listing
-    - IP Black listing
-    - Message Logging
-    - Message Tokenzitaion
 
 12) How to use MUnit ?
 
