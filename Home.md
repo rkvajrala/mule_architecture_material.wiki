@@ -80,6 +80,7 @@
       - Synchronization information like watermarks
       - Temporary access tokens
       - State across cluster nodes
+   - Operations 
        - Store 
        - Retrieve
        - https://blogs.mulesoft.com/dev/anypoint-platform-dev/new-mule-4-objectstore-connector/
