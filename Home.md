@@ -14,7 +14,7 @@
    - Idea of API-Led connectivity approach is to create a seamless network of applications, data and devices 
      connected with reusable APIs.
    - With this approach in IT architecture rather than connecting assets in point to point, build layers of APIs 
-     that are responsible for use APIs and expose each asset as managed API.
+     that are responsible to communicate and expose each asset as managed API.
    - These reusable APIs fall into three categories.
       - SystemAPI - Core systems of record
       - ProcessAPI - Connecting to single or multiple systems api and aggregate data
