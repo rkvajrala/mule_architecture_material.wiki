@@ -22,9 +22,9 @@
    - Exchange for storing, publishing API assets and sharing
 
 5) API Life Cycle ?
-    - Design - Simulate - feedback - Validate
+    - Design - Simulate - Feedback - Validate
     - Build - Test
-    - Version - Secure - Deploy - manage - Troubleshoot - Scale
+    - Version - Secure - Deploy - Manage - Troubleshoot - Scale
 
 4) How to define API specification ?
     - RAML 
