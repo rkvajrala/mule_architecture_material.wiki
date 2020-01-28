@@ -159,6 +159,7 @@
    - Log Message
    - Data points
    - Log Location info
+   - https://www.avioconsulting.com/blog/mule-cloudhub-logging-custom-logger-and-elk
 
 33) Mule development best practices ?
     - https://jazzteam.org/en/technical-articles/best-practices-mule-esb/
