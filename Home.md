@@ -100,7 +100,9 @@
 16) Explain Mule exception strategy ?
     - On Error Propagate
     - On Error Continue
+    - Global Error Handler
     - Mule Error Handler
+
 17) Explain Mule deployment strategy ?
 
 18) Difference between Mule3 and Mule4 ?
