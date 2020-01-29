@@ -11,15 +11,20 @@ Questions:
 
 Links:
 
-https://docs.mulesoft.com/connectors/vm/vm-connector
-https://blogs.mulesoft.com/dev/tech-ramblings/what-is-the-difference-between-using-private-flow-versus-vm-transport/
-https://docs.mulesoft.com/connectors/vm/vm-reference
-https://blogs.mulesoft.com/dev/anypoint-platform-dev/mule-school-the-mulemessage-property-scopes-and-variables/
+- https://docs.mulesoft.com/connectors/vm/vm-connector
+
+- https://blogs.mulesoft.com/dev/tech-ramblings/what-is-the-difference-between-using-private-flow-versus-vm-transport/
+
+- https://docs.mulesoft.com/connectors/vm/vm-reference
+
+- https://blogs.mulesoft.com/dev/anypoint-platform-dev/mule-school-the-mulemessage-property-scopes-and-variables/
+
+- https://docs.mulesoft.com/runtime-manager/cloudhub-fabric
 
 ## JMS Connector
 
 1. JMS vs VM
-1. How to achive reliability pattern through VM/JMS connector ?
+1. How to achieve reliability pattern through VM/JMS connector ?
 
 Links
 
