@@ -165,7 +165,8 @@
     - https://jazzteam.org/en/technical-articles/best-practices-mule-esb/
 
 34) Explain retry mechanism in Mule ?
-   - UnitlSuccessful
+   - UnitlSuccessful 
+   - https://www.mulesoft.com/exchange/org.mule.examples/retry-mechanism-example/
 
 
 
