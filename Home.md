@@ -164,6 +164,7 @@
 
 33) Mule development best practices ?
     - https://jazzteam.org/en/technical-articles/best-practices-mule-esb/
+    - https://docs.mulesoft.com/mule-runtime/4.2/common-dev-strategies
 
 34) Explain retry mechanism in Mule ?
    - UnitlSuccessful 
