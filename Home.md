@@ -166,6 +166,7 @@
 
 34) Explain retry mechanism in Mule ?
    - UnitlSuccessful 
+   - Reconnection strategy in Connector
    - https://www.mulesoft.com/exchange/org.mule.examples/retry-mechanism-example/
 
 
