@@ -149,6 +149,7 @@
 29) Tell me about  SEDA (Staged Event Driven Architecture) Queue 
 
 30) Monitoring and alerts in Mule Application
+   - https://docs.mulesoft.com/runtime-manager/alerts-on-runtime-manager
 
 31) Explain Logging in Cloud-Hub and Its limitations ?
 32) What kind of information do you log ?
