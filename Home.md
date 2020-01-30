@@ -176,5 +176,7 @@
    - Both cases mule instances running on multiple nodes
    - In Server groups where applications are isolated and in case of Cluster groups applications share information and synchronization information   
 
+37) How to improve performance of Mule Applications ?
+
 
 
