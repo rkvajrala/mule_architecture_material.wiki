@@ -117,6 +117,7 @@
       - Simplified logging 
     - Message level 
        - No inbound and outbound properties, No attachments, Flow and session variables
+    - https://www.vanrish.com/blog/2019/01/11/mule-4-ease-your-integration-challenges/
    
 19) How to call Java Code not in the application and its deployment strategy ?
 
@@ -173,8 +174,7 @@
 
 36) Difference between Server group and Cluster group ?
    - Both cases mule instances running on multiple nodes
-   - In Server groups where applications are isolated and in case of Cluster groups applications share information  
-     and synchronization information   
+   - In Server groups where applications are isolated and in case of Cluster groups applications share information and synchronization information   
 
 
 
