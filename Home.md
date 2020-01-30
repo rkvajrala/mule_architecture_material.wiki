@@ -171,5 +171,10 @@
    - Reconnection strategy in Connector
    - https://www.mulesoft.com/exchange/org.mule.examples/retry-mechanism-example/
 
+36) Difference between Server group and Cluster group ?
+   - Both cases mule instances running on multiple nodes
+   - In Server groups where applications are isolated and in case of Cluster groups applications share information  
+     and synchronization information   
+
 
 
