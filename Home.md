@@ -178,5 +178,16 @@
 
 37) How to improve performance of Mule Applications ?
 
+38) List all connectors used far ?
+    - Http Request
+    - Http Listner
+    - VM Connect
+    - Database connector
+    - WebService Connector
+    - SFTP connector
+    - Sales force connector
+    - Object store connector
+ 
+
 
 
