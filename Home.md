@@ -187,6 +187,12 @@
     - SFTP connector
     - Sales force connector
     - Object store connector
+
+39) How to setup SSL Certificates in Mule Cloud Hub ?
+
+40) Trouble shootings Cloud hub applications ? 
+
+41) How to Cache most frequently used data  ?
  
 
 
