@@ -191,8 +191,11 @@
 39) How to setup SSL Certificates in Mule Cloud Hub ?
 
 40) Trouble shootings Cloud hub applications ? 
-
+     
 41) How to Cache most frequently used data  ?
+   - Cache payload of entire API using APOI Policies
+   - Cache only specific information using Object Store or in memory
+
  
 
 
