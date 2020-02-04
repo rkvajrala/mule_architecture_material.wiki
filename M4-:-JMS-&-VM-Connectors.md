@@ -20,6 +20,7 @@ Links:
 - https://blogs.mulesoft.com/dev/anypoint-platform-dev/mule-school-the-mulemessage-property-scopes-and-variables/
 
 - https://docs.mulesoft.com/runtime-manager/cloudhub-fabric
+https://apisero.com/tech-tutorials/f/reliable-messaging-pattern-and-transactions-in-mule-4
 
 ## JMS Connector
 
