@@ -80,10 +80,14 @@
       - Synchronization information like watermarks
       - Temporary access tokens
       - State across cluster nodes
+      - Until Success to store all messages
+      - Cache Module stores cached data  
    - Operations 
        - Store 
        - Retrieve
        - https://blogs.mulesoft.com/dev/anypoint-platform-dev/new-mule-4-objectstore-connector/
+   - Limitations
+       - Serialize of complex objects
 
 12) How to use MUnit ?
 
