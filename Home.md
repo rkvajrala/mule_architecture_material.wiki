@@ -199,6 +199,10 @@
 41) How to Cache most frequently used data  ?
    - Cache payload of entire API using APOI Policies
    - Cache only specific information using Object Store or in memory
+42) Testing Cloud Hub VPC connection 
+    - https://help.mulesoft.com/s/article/Testing-Mulesoft-Cloudhub-VPC-Connection
+
+
 
  
 
