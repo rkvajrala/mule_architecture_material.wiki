@@ -126,6 +126,8 @@
 19) How to call Java Code not in the application and its deployment strategy ?
 
 20) How to secure your configurations ?
+- https://dzone.com/articles/securing-configuration-properties
+
 
 21) Talk about separating configuration from the applications
 
