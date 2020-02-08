@@ -185,7 +185,21 @@
 
 38) List all connectors used far ?
     - Http Request
+     - Authorization
+        - NTLM 
+        - OAuth
+        - Basic Authentication
+        - Digest 
+      - Add Parameters in addition to Body
+        - URI Parameters,Query Parameters, Headers etc
+      - Stream Strategy 
+         - Request level 
+         - Response level 
     - Http Listner
+       - HOST,PORT,BASEPATH
+    - Https Listner
+       - HOST,PORT,BASEPATH,Protocol,TLS:Context
+       
     - VM Connect
     - Database connector
     - WebService Connector
