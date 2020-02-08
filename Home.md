@@ -47,6 +47,7 @@
     - IP Black listing
     - Message Logging
     - Message Tokenzitaion
+12) How to define alerts in API Manager ?
   
 6) AnyPoint-Platform - MuleSoft hosted cloud implementation
 
@@ -66,7 +67,6 @@
            - Policies
         - Visualizer
         - Monitoring & Alerts
- 
       
 8) Mule Event vs Mule Message ?
 
@@ -146,7 +146,6 @@
 24) Difference between map and map objects ?
 
 25) How do you import XML schema ?
-
 
 27) Have you added custom policy for API manager ?
 
