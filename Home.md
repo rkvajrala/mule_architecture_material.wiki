@@ -196,10 +196,10 @@
        - Stream Strategy 
          - Request level 
          - Response level
-       https://docs.mulesoft.com/connectors/http/http-request-ref 
+       - https://docs.mulesoft.com/connectors/http/http-request-ref 
   - HTTP Listner
      - HOST,PORT,BASEPATH
-       https://docs.mulesoft.com/connectors/http/http-listener-ref
+       - https://docs.mulesoft.com/connectors/http/http-listener-ref
   - HTTPS Listner
      - HOST,PORT,BASEPATH,Protocol,TLS:Context
        
