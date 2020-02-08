@@ -196,10 +196,10 @@
        - Stream Strategy 
          - Request level 
          - Response level 
-    - Http Listner
-           - HOST,PORT,BASEPATH
-    - Https Listner
-           - HOST,PORT,BASEPATH,Protocol,TLS:Context
+  - HTTP Listner
+   - HOST,PORT,BASEPATH
+  - HTTPS Listner
+   - HOST,PORT,BASEPATH,Protocol,TLS:Context
        
   ### - VM Connect
   ### - Database connector
