@@ -184,7 +184,7 @@
 37) How to improve performance of Mule Applications ?
 
 38) List all connectors used far ?
-### HTTP Connector   
+### - HTTP Connector   
   - Http Request
        - Authorization
           - NTLM 
