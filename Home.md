@@ -193,6 +193,7 @@
     - SFTP connector
     - Sales force connector
     - Object store connector
+       - https://docs.mulesoft.com/connectors/object-store/object-store-connector   
 
 39) How to setup SSL Certificates in Mule Cloud Hub ?
 
