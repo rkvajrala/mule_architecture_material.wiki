@@ -184,21 +184,21 @@
 37) How to improve performance of Mule Applications ?
 
 38) List all connectors used far ?
-    - Http Request
-     - Authorization
-        - NTLM 
-        - OAuth
-        - Basic Authentication
-        - Digest 
-      - Add Parameters in addition to Body
-        - URI Parameters,Query Parameters, Headers etc
-      - Stream Strategy 
+   ###  - Http Request
+       - Authorization
+          - NTLM 
+          - OAuth
+          - Basic Authentication
+          - Digest 
+       - Add Parameters in addition to Body
+          - URI Parameters,Query Parameters, Headers etc
+       - Stream Strategy 
          - Request level 
          - Response level 
-    - Http Listner
-       - HOST,PORT,BASEPATH
-    - Https Listner
-       - HOST,PORT,BASEPATH,Protocol,TLS:Context
+        - Http Listner
+           - HOST,PORT,BASEPATH
+        - Https Listner
+           - HOST,PORT,BASEPATH,Protocol,TLS:Context
        
     - VM Connect
     - Database connector
