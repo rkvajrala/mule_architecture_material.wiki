@@ -198,9 +198,10 @@
          - Response level 
   - HTTP Listner
      - HOST,PORT,BASEPATH
+       https://docs.mulesoft.com/connectors/http/http-listener-ref
   - HTTPS Listner
      - HOST,PORT,BASEPATH,Protocol,TLS:Context
-       
+       https://docs.mulesoft.com/connectors/http/http-request-ref
   ### - VM Connect
   ### - Database connector
     - WebService Connector
