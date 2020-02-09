@@ -48,6 +48,13 @@
     - Message Logging
     - Message Tokenzitaion
 12) How to define alerts in API Manager ?
+13) What is the purpose of APIKIT Router ?
+
+    The APIkit router is a key message processor that validates requests against the RAML definition, enriches 
+    messages, for example by adding default values to the messages, and routes requests to a flow. "Bad request" 
+    is returned if the request is invalid, for example, and "Not implemented" is returned if the RAML resource 
+    that you request is not associated with a flow.
+
   
 6) AnyPoint-Platform - MuleSoft hosted cloud implementation
 
