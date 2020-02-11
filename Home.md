@@ -241,6 +241,9 @@
            - ALL
    
         - MAx failed records > certain value, you can stop processing
+   
+  - Error handling in Batch job
+      - https://apisero.com/tech-tutorials/f/error-handling-of-batch-jobs-in-mule-4
 
 
  
