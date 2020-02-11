@@ -227,8 +227,20 @@
    - Cache only specific information using Object Store or in memory
 42) Testing Cloud Hub VPC connection 
     - https://help.mulesoft.com/s/article/Testing-Mulesoft-Cloudhub-VPC-Connection
-43) How to set up https endpoint in Mule Application ?
+43) How to set up https endpoint in Mule Application?
 
+44) Tell me about Batch Processing?
+    
+    - Load, Dispatch, Process, and OnComplete
+    - Batch Step 
+        - Acceptance Filter
+           - Where Order greater than 500 dollars
+        - Acceptance Policy
+           - Only Failure 
+           - No Failures
+           - ALL
+   
+        - MAx failed records > certain value, you can stop processing
 
 
  
