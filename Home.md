@@ -136,9 +136,16 @@
     - Github
     - Jenkins
     - https://blogs.mulesoft.com/dev/anypoint-platform-dev/how-to-build-continuous-integration-deployment-api-lifecycle/
-    - Define Cloud Hub Configuration in the POM.xml file.
-    - Where you can mention 
-       - 
+    - Define Cloud Hub Deployment Configuration in the POM.xml file.
+        <muleVersion>4.2.0</muleVersion>
+      	<username>rkvajrala3</username>
+      	<password>Anirudh2008</password>
+      	<environment>Sandbox</environment>
+      	<workerType>Micro</workerType>
+      	<workers>1</workers>
+      	<uri>https://anypoint.mulesoft.com</uri>
+      	<applicationName>app-batching</applicationName>
+    
 
 14) How do you promote code from one environment to another in Mule?
 
