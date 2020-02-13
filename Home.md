@@ -80,10 +80,11 @@
     - Message Logging
     - Message Tokenzitaion
 12) How to define alerts in API Manager?
-    We can define various alerts on API based on RequestCount, ResponseCode, Policy violation, and Response time
+    - We can define various alerts on API based on RequestCount, ResponseCode, Policy violation, and Response time
 13) What is the purpose of APIKIT Router?
 
-    The APIkit router is a key message processor that validates requests against the RAML definition, enrich messages, for example by adding default values to the messages, and routes requests to a flow. "Bad request" 
+    - The APIkit router is a key message processor that validates requests against the RAML definition, enrich 
+    messages, for example by adding default values to the messages, and routes requests to a flow. "Bad request" 
     is returned if the request is invalid, for example, and "Not implemented" is returned if the RAML resource 
     that your request is not associated with a flow.
 14) How to define alerts in Runtime Manager ?
@@ -135,6 +136,9 @@
     - Github
     - Jenkins
     - https://blogs.mulesoft.com/dev/anypoint-platform-dev/how-to-build-continuous-integration-deployment-api-lifecycle/
+    - Define Cloud Hub Configuration in the POM.xml file.
+    - Where you can mention 
+       - 
 
 14) How do you promote code from one environment to another in Mule?
 
