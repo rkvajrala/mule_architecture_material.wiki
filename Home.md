@@ -120,17 +120,17 @@
        - Non Static class -> a: MyClass::new("myString").foo
 
 10) What is an object store and how do you use it?
-   - Is an object store which allows you to store key-value pairs 
+    - Is an object store which allows you to store key-value pairs 
       - Synchronization information like watermarks
       - Temporary access tokens
       - State across cluster nodes
       - Until Success to store all messages
       - Cache Module stores cached data  
-   - Operations 
+    - Operations 
        - Store 
        - Retrieve
        - https://blogs.mulesoft.com/dev/anypoint-platform-dev/new-mule-4-objectstore-connector/
-   - Limitations
+    - Limitations
        - Serialize of complex objects
 
 12) How to use MUnit?
