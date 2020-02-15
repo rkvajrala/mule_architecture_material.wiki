@@ -3,4 +3,5 @@
 - https://docs.mulesoft.com/anypoint-security/
 - https://docs.mulesoft.com/mule-runtime/4.2/tls-configuration
 - https://docs.mulesoft.com/mule-runtime/3.9/mule-credentials-vault
+- https://docs.mulesoft.com/anypoint-security/index-secrets-manager
 
