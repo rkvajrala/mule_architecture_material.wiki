@@ -89,9 +89,17 @@
 
     - The APIkit router is a key message processor that validates requests against the RAML definition, enrich 
     messages, for example by adding default values to the messages, and routes requests to a flow. "Bad request" 
-    is returned if the request is invalid, for example, and "Not implemented" is returned if the RAML resource 
-    that your request is not associated with a flow.
-14) How to define alerts in Runtime Manager ?
+    is returned if the request is invalid, for example, and "Not implemented" is returned if the RAML resource that your request is not associated with a flow.
+
+14) How to define alerts in Runtime Manager?
+
+    - Define alerts based on 
+     - Number of threads.
+     - Memory usage.
+     - Exceeds Traffic threshold.
+     - Deployment failed.
+     - Worker not responding.
+     
    
 6) AnyPoint-Platform - MuleSoft hosted cloud implementation
 
