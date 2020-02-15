@@ -134,6 +134,22 @@
        - Serialize of complex objects
 
 12) How to use MUnit?
+   - MUnit Suite
+      - MUnit Test  
+         - Behavior
+         - Execution
+         - Validation
+      - MUnit Processor
+         - Set Event
+         - Mock When
+         - VerifyCall
+         - Spy processor
+         - fail processor
+         - assert that 
+         - assert equals
+       - Run Before after suite
+       - Run Before after test
+        
 
 13) How to use CICD in developing Mule applications?
     - Maven 
