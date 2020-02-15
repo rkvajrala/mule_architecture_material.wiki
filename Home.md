@@ -232,7 +232,23 @@
    - In Server groups where applications are isolated and in case of Cluster groups applications share information and synchronization information   
 
 37) How to improve the performance of Mule Applications?
+  - We can do performance tuning of Mule Application in 2 fold
+    - Design time
+     - Choose the right processing strategy
+       - Synchronous, Async Queueed, and Non-Blocking IO
+     - Streaming strategy
+        - Repeatable
+        - Non Repeateble
+     - Thread Pools configuration
+     - Connection Pools
+     - Message logging with Warn
+     - Variable and scope 
+     - Payload format
+     - Cache 
+     - Flow reference vs VM Connect
 
+    - Runtime
+     - Fining tuning JVM for Heap Size and Garbage collection
 38) List all connectors used far ?
 ### - HTTP Connector   
   - Http Request
