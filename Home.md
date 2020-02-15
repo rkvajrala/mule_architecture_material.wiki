@@ -197,7 +197,7 @@
 
 25) How do you import XML schema?
 
-27) Have you added a custom policy for API manager ?
+27) Have you added a custom policy for the API manager?
 
 28) what is API Auto Discovery?
      - Add Auto-Discovery Configuration in the mule application
@@ -284,9 +284,31 @@
 41) How to Cache most frequently used data?
    - Cache payload of entire API using APOI Policies
    - Cache only specific information using Object Store or in memory
+
 42) Testing Cloud Hub VPC connection 
     - https://help.mulesoft.com/s/article/Testing-Mulesoft-Cloudhub-VPC-Connection
+
 43) How to set up https endpoint in Mule Application?
+    - Need to add TLSContext
+       - KeyStore
+         - Path
+         - password
+         - Keypassword
+         - cipher suite 
+         - Protocol
+       - Truststore
+         - path
+         - password
+43) How to improve the performance of the HTTP Connector?
+     - HTTP Inbound connections
+       - use NIO
+     - HTTP Outbound connections
+       - maxtheadsActive
+       - Number of HTTP Connector
+       - Number of dispatcher objects
+
+44) How to improve the performance of the database connector?
+     - Connection pools
 
 44) Tell me about Batch Processing?
     
@@ -299,7 +321,7 @@
            - No Failures
            - ALL
    
-        - MAx failed records > certain value, you can stop processing
+        - Max failed records > certain value, you can stop processing
    
   - Error handling in Batch job
       - https://apisero.com/tech-tutorials/f/error-handling-of-batch-jobs-in-mule-4
