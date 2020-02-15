@@ -197,12 +197,14 @@
 
 20) How to secure your configurations?
 - https://dzone.com/articles/securing-configuration-properties
+21) How to safe hiding Mule configurations?
 
 
 21) Talk about separating configuration from the applications
 
 22) Difference between the URI parameter and the query parameter?
      - URI Parameter is used to define new resource request path
+
 23) Common functions used in Dataweave 2.0
     - Map - Iterates over items in an array and outputs the results into a new array.
     - MapObject - Iterates over an object using a mapper that acts on keys, values, or indices of that object.
