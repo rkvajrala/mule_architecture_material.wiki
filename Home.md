@@ -357,8 +357,8 @@
   - Error handling in Batch job
       - https://apisero.com/tech-tutorials/f/error-handling-of-batch-jobs-in-mule-4
 
-45) How do you share flow in Mule 4?
-
+45) How do you share common flows in Mule 4?
+ - https://help.mulesoft.com/s/article/How-to-add-a-call-to-an-external-flow-in-Mule-4
 46) How do you execute flow synchronously in Mule 4?
 
 47) How do you authenticate customer authentication in OAuth?
