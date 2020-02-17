@@ -365,6 +365,8 @@
 
 48) How do you authenticate API without using API Gateway?
 
+49) What is Fanout in streaming?
+
  
 
 
