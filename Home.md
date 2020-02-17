@@ -205,6 +205,7 @@
 
 20) How to secure your configurations?
 - https://dzone.com/articles/securing-configuration-properties
+ - https://docs.mulesoft.com/mule-runtime/4.2/secure-configuration-properties
 21) How to safe hiding Mule configurations?
 
 
