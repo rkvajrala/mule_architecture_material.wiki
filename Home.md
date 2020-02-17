@@ -178,8 +178,10 @@
 14) How do you promote code from one environment to another in Mule?
 
 15) Containerization of Mule Applications
+***
 
-16) Explain Mule exception strategy ?
+
+16) Explain the Mule exception strategy?
     - On Error Propagate
     - On Error Continue
     - Global Error Handler
