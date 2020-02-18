@@ -369,6 +369,11 @@
 
 49) What is Fanout in streaming?
 
+50) Tools used to measure performance of Mule Applications 
+ - Jmeter
+ - https://blogs.mulesoft.com/dev/mule-dev/measuring-the-performance-of-your-mule-esb-application/
+
+
  
 
 
