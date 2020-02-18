@@ -206,8 +206,13 @@
 19) How to call Java code, not in the application and its deployment strategy?
 
 20) How to secure your configurations?
-- https://dzone.com/articles/securing-configuration-properties
- - https://docs.mulesoft.com/mule-runtime/4.2/secure-configuration-properties
+ - Add module Mule Security Property Configuration Extension to Project.
+ - Add the YAML property configuration file and add you secure and non-secure configurations
+ - Add a Global secure configuration to the file.
+    key="${runtime.property}" - This is the passphrase will be provided at deployment time and will be stored in memory and use unencrypt configuration property using ${secure::encrypted.value1}
+- to encrypt values you can use a tool called secure-properties-tool. We can do encryption at both file level and property level.
+  - https://dzone.com/articles/securing-configuration-properties
+  - https://docs.mulesoft.com/mule-runtime/4.2/secure-configuration-properties
 21) How to safe hiding Mule configurations?
 
 
