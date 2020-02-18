@@ -214,7 +214,8 @@
   - https://dzone.com/articles/securing-configuration-properties
   - https://docs.mulesoft.com/mule-runtime/4.2/secure-configuration-properties
 21) How to safe hiding Mule configurations?
-
+  - https://docs.mulesoft.com/runtime-manager/secure-application-properties
+21) Difference between Safehiding and encrypting properties?
 
 21) Talk about separating configuration from the applications
 
