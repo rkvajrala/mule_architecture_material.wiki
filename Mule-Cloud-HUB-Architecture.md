@@ -1,0 +1,1 @@
+- https://docs.mulesoft.com/runtime-manager/cloudhub-architecture
