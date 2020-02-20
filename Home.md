@@ -381,7 +381,8 @@
   - https://blogs.mulesoft.com/dev/mule-dev/measuring-the-performance-of-your-mule-esb-application/
  - Profiling Mule Applications using YourKIT
    - https://docs.mulesoft.com/mule-runtime/4.2/profiling-mule 
-
+51) How to check SSL Handshake in Mule?
+  - -Djavas.net.debug=all or -Djavax.net.debug=ssl:handshake
 
  
 
