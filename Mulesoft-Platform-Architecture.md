@@ -1,7 +1,9 @@
 
 ### Explaining Application Network Basics: 40.00%
 ***
-
+- https://www.mulesoft.com/press-center/catalyst
+- https://blogs.mulesoft.com/dev/anypoint-platform-dev/deployment-options-anypoint-platform/
+- 
 
 ### Establishing Organizational and Platform Foundations: 50.00%
 
