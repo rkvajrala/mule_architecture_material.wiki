@@ -1,5 +1,5 @@
 
-###Explaining Application Network Basics: 40.00%
+****Explaining Application Network Basics: 40.00%
 
 ###Establishing Organizational and Platform Foundations: 50.00%
 
