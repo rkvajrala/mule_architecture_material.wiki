@@ -19,7 +19,7 @@
 
 ### Deploying Mule Applications to CloudHub: 20.00%
 
-###Architecting Performant and Resilient APIs: 33.33%
+### Architecting Performant and Resilient APIs: 33.33%
 
-###Monitoring and Analyzing Application Networks: 50.00%
+### Monitoring and Analyzing Application Networks: 50.00%
 
