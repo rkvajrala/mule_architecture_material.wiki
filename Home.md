@@ -384,6 +384,19 @@
 51) How to check SSL Handshake in Mule?
   - -Djavas.net.debug=all or -Djavax.net.debug=ssl:handshake
 
+52) Tell me about your current network Topology?
+     - We have an Anypoint virtual private cloud (VPC) to host/deploy our cloud hub workers.
+     - We were connecting to our corporate network with secured VPN tunnel and access all the resources behind 
+       corporate firewall.
+     - VPC has 2 environments one for prod and other for Non-Prod.
+     - It has a dedicated load balancer and distributes the load across cloud hub workers.
+     - In the cloud hub, we defined key store and trust store keep our private, public keys and also our trusted 
+       client certs to establish secure communication.
+     - 
+ 
+     
+
+
  
 
 
