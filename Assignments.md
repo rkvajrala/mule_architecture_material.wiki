@@ -1,0 +1,4 @@
+ - batching processing 
+    - Measure performance
+    - Exceptions
+- Mapping
