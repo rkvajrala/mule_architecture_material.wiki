@@ -392,7 +392,10 @@
      - It has a dedicated load balancer and distributes the load across cloud hub workers.
      - In the cloud hub, we defined key store and trust store keep our private, public keys and also our trusted 
        client certs to establish secure communication.
-     - 
+  53) What are the selectors in DW?
+
+  54) What are operators in DW?
+
  
      
 
