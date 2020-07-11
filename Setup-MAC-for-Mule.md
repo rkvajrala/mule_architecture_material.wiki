@@ -1,6 +1,6 @@
-#Install JDK 1.8
-#Install AnypointStudio 7.5
-#Install Enterprise Standalone version
+# Install JDK 1.8
+# Install AnypointStudio 7.5
+# Install Enterprise Standalone version
 # MAVEN SET UP 
 1) Download mvn from the maven site
 2) Add MVN path to .bash_profile
