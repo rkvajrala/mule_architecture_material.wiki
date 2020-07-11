@@ -28,4 +28,5 @@
   password: Anirudh2008
   url : http://localhost:8080/
 https://www.macminivault.com/installing-jenkins-on-macos/
-# 
+# Jmeter 
+  sh jmeter.sh
