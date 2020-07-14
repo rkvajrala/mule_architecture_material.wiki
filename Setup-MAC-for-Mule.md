@@ -30,3 +30,4 @@
 https://www.macminivault.com/installing-jenkins-on-macos/
 # Jmeter 
   sh jmeter.sh
+# Setting up Node JS
