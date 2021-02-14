@@ -397,3 +397,6 @@
   54) What are operators in DW?
   55) https://wp.nyu.edu/developers/2018/03/29/mule-development-best-practices/
   56) Disadvantage of API Led connectivity ?
+  57) How to implement Transactions in JMS and VM Queue ?
+       https://www.mindsmapped.com/transaction-management-in-mule-esb/
+
