@@ -10,6 +10,8 @@ A network architecture in Cloud Hub and VPC
 
 - A and CNAME records are standard DNS records. ALIAS and URL records are custom DNS records provided by DNSimple’s DNS hosting. Both of them are translated internally into A records to ensure compatibility with the DNS protocol.
 
+https://blogs.mulesoft.com/api-integration/cloud/how-to-distribute-your-api-traffic-with-mulesoft-load-balancers/?utm_source=linkedin&utm_medium=referral
+
 These are the main differences:
 
 - The A record maps a name to one or more IP addresses when the IP are known and stable.
