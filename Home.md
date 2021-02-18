@@ -399,4 +399,25 @@
   56) Disadvantage of API Led connectivity ?
   57) How to implement Transactions in JMS and VM Queue ?
        https://www.mindsmapped.com/transaction-management-in-mule-esb/
+  58) Integration Patterns
+      - Transformation one format to other or to a different schema
+      - Message Enrichment
+        - Variables
+        - target 
+      - content based routing
+      - Sequential processing
+       - For each
+       - flow with max concurrency set 1
+       -
+      - Parallel processing 
+        - Async
+        - Scatter Geather
+        - JMS
+        - VM Connect
+     - CDM 
+      
+  
+
+
+
 
